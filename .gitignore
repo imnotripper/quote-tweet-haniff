@@ -1,0 +1,6 @@
+kit/
+*.tar.gz
+muse-usage.jsonl
+transcripts*
+out/
+node_modules
